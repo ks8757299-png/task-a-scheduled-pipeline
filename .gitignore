@@ -1,0 +1,31 @@
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+
+# Python environments and cache
+.venv/
+venv/
+airflow-venv/
+airflow-venv311/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local Airflow state and logs
+airflow-home/
+logs/
+
+# Generated input/output data
+data/
+*.csv
+*.parquet
+
+# Spark temporary output
+.sparkStaging/
+spark-warehouse/
+
+# Local backups
+*.before-*
+*.backup
